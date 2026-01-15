@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeñaGas | Panel de Administración</title>
+    <link rel="stylesheet" href="css/gestorstock.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Feña<span>Gas</span> Admin</div>
+        <div class="admin-info">
+            Sesión: <strong>Administrador Central</strong> | <a href="index.html" style="color:white;">Salir</a>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <aside>
+            <nav>
+                <a href="admin.html">📊 Resumen General</a>
+                <a href="pendiente.html">🚚 Pedidos Pendientes</a>
+                <a href="gestorstock.html" class="active">📦 Gestión de Stock</a>
+                <a href="clienteadmin.html">👥 Clientes</a>
+                <a href="configuracionadm.html">⚙️ Configuración</a>
+            </nav>
+        </aside>
+
+        <main>
+            <main>
+                <h2 style="color: var(--azul-seguridad); margin-top: 0;">📦 Gestión de Inventario (Stock)</h2>
+
+                <div class="stats-grid">
+                    <div class="stat-card" style="border-bottom-color: #f39c12;">
+                        <h3>Cilindros 11kg</h3>
+                        <p>120 <small style="font-size: 0.8rem; color: #666;">unid.</small></p>
+                        <div style="background: #eee; height: 8px; border-radius: 4px; margin-top: 10px;">
+                            <div style="background: #f39c12; width: 60%; height: 100%; border-radius: 4px;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card" style="border-bottom-color: var(--azul-seguridad);">
+                        <h3>Cilindros 15kg</h3>
+                        <p>85 <small style="font-size: 0.8rem; color: #666;">unid.</small></p>
+                        <div style="background: #eee; height: 8px; border-radius: 4px; margin-top: 10px;">
+                            <div
+                                style="background: var(--azul-seguridad); width: 45%; height: 100%; border-radius: 4px;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card" style="border-bottom-color: var(--naranja-llama);">
+                        <h3>Cilindros 45kg</h3>
+                        <p>12 <small style="font-size: 0.8rem; color: #666;">unid.</small></p>
+                        <p style="color: var(--naranja-llama); font-size: 0.7rem; margin: 5px 0 0 0;">⚠️ STOCK BAJO</p>
+                        <div style="background: #eee; height: 8px; border-radius: 4px; margin-top: 5px;">
+                            <div
+                                style="background: var(--naranja-llama); width: 15%; height: 100%; border-radius: 4px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tabla-container">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <h3>Detalle de Carga en Bodega</h3>
+                        <button class="btn-accion" style="background: var(--exito);">+ Registrar Entrada de
+                            Camión</button>
+                    </div>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tipo de Gas</th>
+                                <th>En Bodega</th>
+                                <th>En Camiones (Ruta)</th>
+                                <th>Total Real</th>
+                                <th>Estado</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Gas 11kg</strong></td>
+                                <td>80</td>
+                                <td>40</td>
+                                <td>120</td>
+                                <td><span class="status entregado">Óptimo</span></td>
+                                <td><button class="btn-accion">Ajustar</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Gas 15kg</strong></td>
+                                <td>50</td>
+                                <td>35</td>
+                                <td>85</td>
+                                <td><span class="status entregado">Óptimo</span></td>
+                                <td><button class="btn-accion">Ajustar</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Gas 45kg</strong></td>
+                                <td>5</td>
+                                <td>7</td>
+                                <td>12</td>
+                                <td><span class="status pendiente">Reponer</span></td>
+                                <td><button class="btn-accion"
+                                        style="background:var(--naranja-llama);">Solicitar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </main>
+    </div>
+    <footer style="background: #222; color: white; text-align: center; padding: 15px; font-size: 0.8rem;">
+        &copy; 2026 Panel de Control Interno - FeñaGas Servicios Profesionales
+    </footer>
+
+</body>
+
+</html>

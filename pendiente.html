@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeñaGas | Panel de Administración</title>
+    <link rel="stylesheet" href="css/pendiente.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Feña<span>Gas</span> Admin</div>
+        <div class="admin-info">
+            Sesión: <strong>Administrador Central</strong> | <a href="index.html" style="color:white;">Salir</a>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <aside>
+            <nav>
+                <a href="admin.html">📊 Resumen General</a>
+                <a href="pendiente.html" class="active">🚚 Pedidos Pendientes</a>
+                <a href="gestorstock.html">📦 Gestión de Stock</a>
+                <a href="clienteadmin.html">👥 Clientes</a>
+                <a href="configuracionadm.html">⚙️ Configuración</a>
+            </nav>
+        </aside>
+
+        <main>
+            <h2 style="color: var(--azul-seguridad); margin-top: 0;">🚚 Gestión de Pedidos y Entregas</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card" style="border-bottom-color: #f39c12;">
+                    <h3>Pendientes</h3>
+                    <p>04</p>
+                </div>
+                <div class="stat-card" style="border-bottom-color: var(--azul-seguridad);">
+                    <h3>En Camino</h3>
+                    <p>02</p>
+                </div>
+                <div class="stat-card" style="border-bottom-color: var(--exito);">
+                    <h3>Entregados Hoy</h3>
+                    <p>15</p>
+                </div>
+            </div>
+
+            <div class="tabla-container">
+                <h3>Listado Detallado</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Cliente</th>
+                            <th>Dirección</th>
+                            <th>Producto</th>
+                            <th>Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#8842</td>
+                            <td>Juan Pérez</td>
+                            <td>Av. Central 123</td>
+                            <td>Gas 15kg</td>
+                            <td><span class="status pendiente">Pendiente</span></td>
+                            <td><button class="btn-accion">Asignar Chofer</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>#8841</td>
+                            <td>María Soto</td>
+                            <td>Calle Los Pinos 45</td>
+                            <td>Gas 45kg</td>
+                            <td><span class="status"
+                                    style="background: #cfe2ff; color: #084298; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 0.8rem;">En
+                                    Camino</span></td>
+                            <td><button class="btn-accion">Ver Mapa</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>#8840</td>
+                            <td>Pedro Aranda</td>
+                            <td>Pasaje Norte 789</td>
+                            <td>Gas 5kg</td>
+                            <td><span class="status entregado">Entregado</span></td>
+                            <td><button class="btn-accion" style="background:#6c757d;">Detalles</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>#8839</td>
+                            <td>Lucía Méndez</td>
+                            <td>Condominio El Sol</td>
+                            <td>Gas 15kg (x2)</td>
+                            <td><span class="status entregado">Entregado</span></td>
+                            <td><button class="btn-accion" style="background:#6c757d;">Detalles</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <footer style="background: #222; color: white; text-align: center; padding: 15px; font-size: 0.8rem;">
+        &copy; 2026 Panel de Control Interno - FeñaGas Servicios Profesionales
+    </footer>
+
+</body>
+
+</html>

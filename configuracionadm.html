@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeñaGas | Panel de Administración</title>
+    <link rel="stylesheet" href="css/configuracionadmin.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Feña<span>Gas</span> Admin</div>
+        <div class="admin-info">
+            Sesión: <strong>Administrador Central</strong> | <a href="index.html" style="color:white;">Salir</a>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <aside>
+            <nav>
+                <a href="admin.html">📊 Resumen General</a>
+                <a href="pendiente.html">🚚 Pedidos Pendientes</a>
+                <a href="gestorstock.html">📦 Gestión de Stock</a>
+                <a href="clienteadmin.html">👥 Clientes</a>
+                <a href="configuracionadm.html" class="active">⚙️ Configuración</a>
+            </nav>
+        </aside>
+
+        <main style="padding: 20px 5%; max-width: 1200px; margin: 0 auto; flex-grow: 1;">
+            <h2 style="color: var(--azul-seguridad);">⚙️ Configuración de Personal</h2>
+            <p style="color: #666; margin-bottom: 25px;">Gestión de roles, accesos y seguridad del sistema.</p>
+            
+
+            <div class="tabla-container">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3>Lista de Empleados y Roles</h3>
+                    <button class="btn-accion" style="background: var(--exito);">+ Agregar Nuevo Miembro</button>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre Empleado</th>
+                            <th>Rol en la Empresa</th>
+                            <th>Permisos</th>
+                            <th>Estado Acceso</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Fernando "Feña" Gas</strong></td>
+                            <td><span class="status" style="background: #ebdef0; color: #8e44ad;">Super Admin</span>
+                            </td>
+                            <td>Acceso Total (Dueño)</td>
+                            <td><span class="status entregado">Activo</span></td>
+                            <td><button class="btn-accion" disabled
+                                    style="opacity:0.5; cursor:not-allowed;">Inamovible</button></td>
+                        </tr>
+                        <tr>
+                            <td>Juan Pérez Soto</td>
+                            <td><span class="status" style="background: #d6eaf8; color: #2e86c1;">Administrador</span>
+                            </td>
+                            <td>Gestión de Stock y Pedidos</td>
+                            <td><span class="status entregado">Activo</span></td>
+                            <td><button class="btn-accion">Editar</button></td>
+                        </tr>
+                        <tr>
+                            <td>María Luz Aravena</td>
+                            <td><span class="status" style="background: #d6eaf8; color: #2e86c1;">Administrador</span>
+                            </td>
+                            <td>Gestión de Clientes y Rutas</td>
+                            <td><span class="status entregado">Activo</span></td>
+                            <td><button class="btn-accion">Editar</button></td>
+                        </tr>
+                        <tr>
+                            <td>Roberto Contador S.A.</td>
+                            <td><span class="status" style="background: #d1f2eb; color: #16a085;">Contador</span></td>
+                            <td>Sólo Transacciones y Ventas</td>
+                            <td><span class="status entregado">Activo</span></td>
+                            <td><button class="btn-accion">Editar</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <footer style="background: #222; color: white; text-align: center; padding: 15px; font-size: 0.8rem;">
+        &copy; 2026 Panel de Control Interno - FeñaGas Servicios Profesionales
+    </footer>
+
+</body>
+
+</html>

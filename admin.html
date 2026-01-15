@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeñaGas | Panel de Administración</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Feña<span>Gas</span> Admin</div>
+        <div class="admin-info">
+            Sesión: <strong>Administrador Central</strong> | <a href="index.html" style="color:white;">Salir</a>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <aside>
+            <nav>
+                <a href="admin.html" class="active">📊 Resumen General</a>
+                <a href="pendiente.html">🚚 Pedidos Pendientes</a>
+                <a href="gestorstock.html">📦 Gestión de Stock</a>
+                <a href="clienteadmin.html">👥 Clientes</a>
+                <a href="configuracionadm.html">⚙️ Configuración</a>
+            </nav>
+        </aside>
+
+        <main>
+            <h2 style="color: var(--azul-seguridad); margin-top: 0;">Panel de Control</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Pedidos Hoy</h3>
+                    <p>9</p>
+                </div>
+                <div class="stat-card" style="border-color: var(--rojo-emergencia);">
+                    <h3>Stock Crítico</h3>
+                    <p>3</p>
+                </div>
+                <div class="stat-card" style="border-color: var(--exito);">
+                    <h3>Ventas del Mes</h3>
+                    <p>$1.240.000</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Repartidores Activos</h3>
+                    <p>3</p>
+                </div>
+            </div>
+
+            <div class="tabla-container">
+                <h3>Últimos Pedidos Recibidos</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Cliente</th>
+                            <th>Producto</th>
+                            <th>Dirección</th>
+                            <th>Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#8842</td>
+                            <td>Juan Pérez</td>
+                            <td>Cilindro 15kg</td>
+                            <td>Av. Principal 123</td>
+                            <td><span class="status pendiente">Pendiente</span></td>
+                            <td><a href="pendiente.html" class="btn-accion">Asignar Ruta</a></td>
+                        </tr>
+                        <tr>
+                            <td>#8841</td>
+                            <td>María López</td>
+                            <td>Cilindro 11kg (x2)</td>
+                            <td>Calle Los Olivos 45</td>
+                            <td><span class="status entregado">Entregado</span></td>
+                            <td><a href="pendiente.html" class="btn-accion" style="background:#666;">Ver Detalle</a></td>
+                        </tr>
+                        <tr>
+                            <td>#8840</td>
+                            <td>Carlos Ruiz</td>
+                            <td>Gas Catalítico</td>
+                            <td>Pasaje Esmeralda 9</td>
+                            <td><span class="status pendiente">Pendiente</span></td>
+                            <td><a href="pendiente.html" class="btn-accion">Asignar Ruta</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+        
+    </div>
+
+    <footer style="background: #222; color: white; text-align: center; padding: 15px; font-size: 0.8rem;">
+        &copy; 2026 Panel de Control Interno - FeñaGas Servicios Profesionales
+    </footer>
+
+</body>
+</html>

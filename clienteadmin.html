@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeñaGas | Panel de Administración</title>
+    <link rel="stylesheet" href="css/clienteadmin.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Feña<span>Gas</span> Admin</div>
+        <div class="admin-info">
+            Sesión: <strong>Administrador Central</strong> | <a href="index.html" style="color:white;">Salir</a>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <aside>
+            <nav>
+                <a href="ad">📊 Resumen General</a>
+                <a href="pendiente.html">🚚 Pedidos Pendientes</a>
+                <a href="gestorstock.html">📦 Gestión de Stock</a>
+                <a href="clienteadmin.html" class="active">👥 Clientes</a>
+                <a href="configuracionadm.html">⚙️ Configuración</a>
+            </nav>
+        </aside>
+
+        <main style="padding: 20px 5%; max-width: 1200px; margin: 0 auto;">
+            <h2 style="color: var(--azul-seguridad);">👥 Gestión de Clientes</h2>
+
+            <div class="stats-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 30px;">
+                <div class="stat-card">
+                    <h3>Total Clientes</h3>
+                    <p>10</p>
+                </div>
+                <div class="stat-card" style="border-bottom-color: var(--exito);">
+                    <h3>Nuevos Mes</h3>
+                    <p>+2</p>
+                </div>
+                <div class="stat-card" style="border-bottom-color: #f39c12;">
+                    <h3>Frecuentes</h3>
+                    <p>6</p>
+                </div>
+            </div>
+
+
+
+            <div class="tabla-container">
+            </div>
+
+            <div class="tabla-container">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3>Directorio de Contactos</h3>
+                    <div>
+                        <input type="text" placeholder="Buscar por RUT "
+                            style="padding: 8px; border: 1px solid #ddd; border-radius: 4px; width: 250px;">
+                    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre Completo</th>
+                            <th>RUT / ID</th>
+                            <th>Teléfono</th>
+                            <th>Última Compra</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#C-010</td>
+                            <td>Carlos Iturra Muñoz</td>
+                            <td>15.678.901-2</td>
+                            <td>+56 9 8877 6655</td>
+                            <td>Hoy (11/01/2026)</td>
+                            <td>
+                                <button class="btn-accion">Ver Perfil</button>
+                                <button class="btn-accion" style="background: #6c757d;">Historial</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#C-009</td>
+                            <td>Marcela Paz Lagos</td>
+                            <td>18.234.567-k</td>
+                            <td>+56 9 5544 3322</td>
+                            <td>08/01/2026</td>
+                            <td>
+                                <button class="btn-accion">Ver Perfil</button>
+                                <button class="btn-accion" style="background: #6c757d;">Historial</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#C-008</td>
+                            <td>Roberto Fernández</td>
+                            <td>12.890.123-4</td>
+                            <td>+56 9 1122 3344</td>
+                            <td>05/01/2026</td>
+                            <td>
+                                <button class="btn-accion">Ver Perfil</button>
+                                <button class="btn-accion" style="background: #6c757d;">Historial</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <footer style="background: #222; color: white; text-align: center; padding: 15px; font-size: 0.8rem;">
+        &copy; 2026 Panel de Control Interno - FeñaGas Servicios Profesionales
+    </footer>
+
+</body>
+
+</html>
